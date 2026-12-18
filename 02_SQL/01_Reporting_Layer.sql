@@ -2,8 +2,11 @@
 -- REPORTING LAYER
 -- ==========================================================
 
+USE DATABASE RETAIL_CUSTOMER_BEHAVIOR_DB;
+USE SCHEMA RETAIL_ANALYSIS;
 
 -- 1. FACT SALES VIEW
+
 CREATE OR REPLACE VIEW VW_FACT_SALES AS
 SELECT
     INVOICE,
@@ -15,13 +18,19 @@ SELECT
     FROM CLEAN_TRANSACTIONS;
 
 -- 2. DIM CUSTOMER VIEW
+-- Assigns each customer a representative country based on
+-- the highest number of transaction lines.
+-- Ties are resolved alphabetically by country.
+-- Geographic analysis uses assigned customer country
+-- rather than original transaction-level country.
+
 CREATE OR REPLACE VIEW VW_DIM_CUSTOMERS AS
 WITH CUSTOMER_COUNTRY AS
 (
     SELECT
         CUSTOMER_ID,
         COUNTRY,
-        COUNT(*) AS ORDER_COUNT
+        COUNT(*) AS TRANSACTION_LINE_COUNT
     FROM CLEAN_TRANSACTIONS
     GROUP BY CUSTOMER_ID, COUNTRY
 ),
@@ -30,10 +39,10 @@ RANKED_COUNTRIES AS
     SELECT
         CUSTOMER_ID,
         COUNTRY,
-        ORDER_COUNT,
+        TRANSACTION_LINE_COUNT,
         ROW_NUMBER() OVER (
             PARTITION BY CUSTOMER_ID
-            ORDER BY ORDER_COUNT DESC, COUNTRY
+            ORDER BY TRANSACTION_LINE_COUNT DESC, COUNTRY
         ) AS RN
     FROM CUSTOMER_COUNTRY
 )
@@ -46,6 +55,12 @@ ORDER BY CUSTOMER_ID;
 
 ------------------------------------------------------------
 -- 3. DIM PRODUCT VIEW
+-- Selects the most frequently occurring description
+-- for each stock code based on transaction line counts.
+-- Ties are resolved alphabetically by description.
+-- Non-merchandise stock codes are retained to maintain
+-- consistency with the cleaned transaction dataset.
+
 CREATE OR REPLACE VIEW VW_DIM_PRODUCTS AS
 WITH PRODUCT_DESCRIPTION AS
 (
@@ -82,7 +97,7 @@ WITH DATE_RANGE AS
     SELECT
         DATEADD(
             DAY,
-            SEQ4(),
+            ROW_NUMBER() OVER (ORDER BY SEQ4()) - 1,
             (
                 SELECT MIN(CAST(INVOICEDATE AS DATE))
                 FROM CLEAN_TRANSACTIONS
