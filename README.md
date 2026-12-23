@@ -2,13 +2,13 @@
 
 ## Project Overview
 
-Retail Business Performance Intelligence is an end-to-end business intelligence project developed using the Online Retail II dataset to analyze retail business performance, customer purchasing behaviour, customer segmentation, spending concentration, product performance, and historical spending trends.
+Retail Business Performance Intelligence is an end-to-end business intelligence project developed using the Online Retail II dataset to analyze retail business performance, customer purchasing behavior, customer segmentation, spending concentration, product performance, and historical spending trends.
 
 This project extends the Retail Customer Behavior Analysis project, where retail transaction data was profiled, cleaned, and analyzed using SQL in Snowflake.
 
 The SQL reporting layer and RFM segmentation results were exported as CSV files and imported into Power BI to develop an interactive seven-page dashboard.
 
-The project combines SQL-based data preparation, analytical modelling, DAX calculations, interactive visualizations, and business reporting to support data-driven decision-making.
+The project combines SQL-based data preparation, analytical modeling, DAX calculations, interactive visualizations, and business reporting to support data-driven decision-making.
 
 ---
 
@@ -22,12 +22,12 @@ The project combines SQL-based data preparation, analytical modelling, DAX calcu
 
 ## Business Problem
 
-Retail businesses generate large volumes of transactional data. However, raw transaction records alone do not provide sufficient information for understanding business performance and customer purchasing behaviour.
+Retail businesses generate large volumes of transactional data. However, raw transaction records alone do not provide sufficient information for understanding business performance and customer purchasing behavior.
 
 Business users need to understand:
 
 - Overall retail business performance.
-- Customer purchasing and repeat purchase behaviour.
+- Customer purchasing and Repeat Purchase Behavior.
 - High-value customer segments.
 - Customer spending concentration.
 - Product performance.
@@ -43,7 +43,7 @@ This project addresses these requirements by transforming retail transaction dat
 - Develop an interactive retail business performance dashboard using Power BI.
 - Reuse the SQL reporting layer developed in Snowflake.
 - Monitor key business performance indicators.
-- Analyze customer purchasing and repeat purchase behaviour.
+- Analyze customer purchasing and Repeat Purchase Behavior.
 - Visualize SQL-generated RFM customer segments.
 - Analyze customer spending concentration using dynamic spending groups and deciles.
 - Evaluate product performance based on gross spending, quantity sold, and order frequency.
@@ -76,7 +76,7 @@ https://archive.ics.uci.edu/dataset/502/online+retail+ii
 | Removal Category | Records Excluded |
 |---|---:|
 | Missing Customer IDs | 243,007 |
-| Cancelled Invoices after Customer ID Filtering | 18,744 |
+| Canceled Invoices after Customer ID Filtering | 18,744 |
 | Invalid Prices after Previous Filters | 71 |
 | Total Excluded Records | 261,822 |
 
@@ -96,7 +96,7 @@ Data Profiling and Cleaning
 (Snowflake SQL)
         |
         v
-Customer Behaviour Analysis
+Customer Behavior Analysis
         |
         v
 RFM Segmentation and Spending
@@ -264,7 +264,7 @@ Provides a high-level summary of overall retail business performance.
 
 ### 2. Customer Intelligence
 
-Analyzes customer purchasing behaviour and repeat purchase patterns.
+Analyzes customer purchasing behavior and repeat purchase patterns.
 
 **Key Metrics**
 
@@ -285,7 +285,7 @@ Analyzes customer purchasing behaviour and repeat purchase patterns.
 
 Customer classification is based on distinct purchase invoices within the historical analysis period.
 
-Repeat purchase behaviour does not necessarily indicate long-term customer loyalty.
+Repeat Purchase Behavior does not necessarily indicate long-term customer loyalty.
 
 [View Customer Intelligence](05_Outputs/02_Dashboard_Screenshots/02_Customer_Intelligence.png)
 
@@ -293,7 +293,7 @@ Repeat purchase behaviour does not necessarily indicate long-term customer loyal
 
 Visualizes customer segments generated through SQL-based RFM analysis.
 
-RFM analysis evaluates customers using three purchasing behaviour metrics:
+RFM analysis evaluates customers using three purchasing behavior metrics:
 
 - Recency: Time since the customer's most recent purchase.
 - Frequency: Number of distinct purchase invoices.
@@ -404,7 +404,7 @@ Summarizes the major analytical findings and provides business recommendations b
 The page covers:
 
 - Year-end spending trends.
-- Repeat purchase behaviour.
+- Repeat Purchase Behavior.
 - High-value customer contribution.
 - Geographical spending concentration.
 - Customer spending concentration.
@@ -463,9 +463,9 @@ The following results represent the complete cleaned dataset without report filt
 
 ### 1. Year-End Spending Trends
 
-October and November each recorded over £1 million in gross spending in both 2010 and 2011, indicating stronger spending activity towards the end of these years.
+October and November each recorded over £1 million in gross spending in both 2010 and 2011, indicating stronger spending activity toward the end of these years.
 
-### 2. Repeat Purchase Behaviour
+### 2. Repeat Purchase Behavior
 
 Repeat customers account for 72.39% of the total customer base, showing that most customers made additional purchases during the analysis period.
 
@@ -501,7 +501,7 @@ The dashboard follows a consistent visual design across all seven report pages.
 
 Key design considerations include:
 
-- Consistent colour theme and page headers.
+- Consistent color theme and page headers.
 - Clear KPI cards and visual titles.
 - Appropriate chart selection based on analytical requirements.
 - Consistent currency and numerical formatting.
@@ -511,7 +511,7 @@ Key design considerations include:
 - Controlled visual interactions.
 - Clear analytical notes where required.
 
-Conditional formatting includes data bars, background colours, and font colours to improve readability and support meaningful comparisons.
+Conditional formatting includes data bars, background colors, and font colors to improve readability and support meaningful comparisons.
 
 Country filtering is synchronized across the six analytical pages.
 
@@ -523,7 +523,7 @@ The Customer Intelligence and Customer Segmentation pages retain their historica
 
 ## Data Validation
 
-The project incorporates validation across SQL analysis, exported datasets, Power BI data modelling, DAX calculations, and dashboard reporting.
+The project incorporates validation across SQL analysis, exported datasets, Power BI data modeling, DAX calculations, and dashboard reporting.
 
 Validation activities include:
 
@@ -581,7 +581,7 @@ For detailed explanations, refer to the [Analytical Limitations](04_Documentatio
 - Microsoft Power BI Desktop
 - Power Query
 - DAX
-- Star-Schema-Based Data Modelling
+- Star-Schema-Based Data Modeling
 - Interactive Dashboarding
 - Conditional Formatting
 - Slicer Synchronization
@@ -697,7 +697,7 @@ The PDF provides a static representation of the report. Scrollable tables displa
 - Thirty-four organized DAX measures.
 - SQL-based RFM customer segmentation.
 - Dynamic customer spending group and decile analysis.
-- Customer purchase behaviour analysis.
+- Customer purchase behavior analysis.
 - Product performance analysis.
 - Geographical spending analysis.
 - Monthly growth and quarterly spending analysis.
@@ -714,7 +714,7 @@ The project transforms retail transaction data into structured and meaningful bu
 The dashboard enables business users to:
 
 - Monitor overall retail business performance.
-- Understand customer purchasing behaviour.
+- Understand customer purchasing behavior.
 - Identify high-value customer segments.
 - Evaluate customer spending concentration.
 - Compare product performance.
@@ -728,6 +728,6 @@ By combining Snowflake SQL and Power BI, the project demonstrates a complete ana
 
 ## Project Outcome
 
-Retail Business Performance Intelligence demonstrates the practical application of SQL, data cleaning, customer behaviour analysis, data modelling, DAX, dashboard development, and business reporting within an integrated retail analytics project.
+Retail Business Performance Intelligence demonstrates the practical application of SQL, data cleaning, Customer Behavior Analysis, data modeling, DAX, dashboard development, and business reporting within an integrated retail analytics project.
 
 The final solution provides a structured and interactive approach to understanding historical retail business performance while maintaining transparency about data quality, analytical assumptions, and reporting limitations.

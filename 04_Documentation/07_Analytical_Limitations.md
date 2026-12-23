@@ -4,7 +4,7 @@
 
 The Retail Business Performance Intelligence project analyzes historical retail transaction data using Snowflake SQL and Power BI.
 
-Although the project provides meaningful insights into customer behaviour, spending concentration, product performance, and business trends, certain data and methodological limitations must be considered when interpreting the results.
+Although the project provides meaningful insights into customer behavior, spending concentration, product performance, and business trends, certain data and methodological limitations must be considered when interpreting the results.
 
 This document explains the identified limitations, their analytical impact, and the appropriate interpretation of the findings.
 
@@ -16,7 +16,7 @@ This document explains the identified limitations, their analytical impact, and 
 
 **Limitation:**
 
-Cancelled invoices and return-related negative quantities were excluded during data cleaning. Original positive purchase transactions were retained even when corresponding cancellation transactions were excluded.
+Canceled invoices were excluded during data cleaning, removing the associated return-related transaction lines. Original positive purchase transactions were retained even when corresponding cancellation transactions were excluded.
 
 **Analytical Impact:**
 
@@ -38,7 +38,7 @@ A total of 243,007 original transaction records containing missing Customer IDs 
 
 **Analytical Impact:**
 
-Transactions without identifiable customers are not represented in the final customer behaviour analysis or dashboard KPIs.
+Transactions without identifiable customers are not represented in the final customer behavior analysis or dashboard KPIs.
 
 The cleaned dataset therefore does not represent every transaction recorded in the original dataset.
 
@@ -148,11 +148,11 @@ The dataset does not contain confirmed customer churn labels or information abou
 
 Customers classified as Lost Customers or At Risk cannot be confirmed as permanently inactive or churned.
 
-Similarly, repeat purchase behaviour does not establish current customer loyalty.
+Similarly, repeat purchase behavior does not establish current customer loyalty.
 
 **Correct Interpretation:**
 
-RFM segments represent historical purchasing behaviour and relative customer characteristics.
+RFM segments represent historical purchasing behavior and relative customer characteristics.
 
 Lost Customers and At Risk customers represent potential re-engagement opportunities rather than confirmed customer churn.
 
@@ -334,4 +334,4 @@ The identified limitations define the scope and appropriate interpretation of th
 
 By documenting data quality considerations, analytical assumptions, calculation boundaries, and reporting limitations, the project provides transparency regarding how its findings were generated and how they should be used.
 
-The final dashboard supports historical business performance analysis, customer behaviour analysis, spending concentration assessment, product analysis, and informed business planning within the boundaries of the available dataset.
+The final dashboard supports historical business performance analysis, customer behavior analysis, spending concentration assessment, product analysis, and informed business planning within the boundaries of the available dataset.

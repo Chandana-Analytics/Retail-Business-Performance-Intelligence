@@ -4,7 +4,7 @@
 
 The Retail Business Performance Intelligence project extends the **Retail Customer Behavior Analysis** SQL project developed using Snowflake.
 
-The original SQL project focused on understanding retail customer purchasing behaviour through structured data preparation and analytical SQL queries.
+The original SQL project focused on understanding retail customer purchasing behavior through structured data preparation and analytical SQL queries.
 
 ### Data Preparation
 
@@ -13,7 +13,7 @@ The original SQL project focused on understanding retail customer purchasing beh
 - Data Cleaning
 - Data Quality Validation
 
-### Customer Behaviour Analysis
+### Customer Behavior Analysis
 
 The SQL project generated nine analytical outputs:
 
@@ -51,7 +51,7 @@ These views provide the foundation for the Power BI data model.
 | 02_Customer_Intelligence_View.sql | Creates the customer intelligence reporting view. |
 | 03_RFM_Segmentation.sql | Documents the RFM scoring, customer segmentation, and customer-level export methodology used in the original SQL project. |
 
-The complete data loading, profiling, cleaning, and customer behaviour analysis scripts are maintained in the original Retail Customer Behavior Analysis project.
+The complete data loading, profiling, cleaning, and customer behavior analysis scripts are maintained in the original Retail Customer Behavior Analysis project.
 
 ## 4. SQL-to-Power BI Integration
 
@@ -80,15 +80,15 @@ RFM scores and segment assignments remain based on the original SQL-generated cu
 | Retail Customer Behavior Analysis | Retail Business Performance Intelligence |
 |---|---|
 | Data loading and profiling | Reporting-layer integration |
-| Data cleaning and validation | Power Query and data modelling |
-| SQL customer behaviour analysis | Interactive customer intelligence reporting |
+| Data cleaning and validation | Power Query and data modeling |
+| SQL customer behavior analysis | Interactive customer intelligence reporting |
 | RFM scoring and segmentation | Customer segmentation visualization |
 | Spending contribution analysis | Dynamic DAX spending concentration analysis |
 | SQL analytical outputs | Interactive dashboards and business reporting |
 
 Both projects form a connected end-to-end data analytics workflow.
 
-The SQL project focuses on data preparation and analytical logic, while the Power BI project extends those results through data modelling, DAX calculations, interactive visualizations, business insights, and recommendations.
+The SQL project focuses on data preparation and analytical logic, while the Power BI project extends those results through data modeling, DAX calculations, interactive visualizations, business insights, and recommendations.
 
 ## 7. Conclusion
 

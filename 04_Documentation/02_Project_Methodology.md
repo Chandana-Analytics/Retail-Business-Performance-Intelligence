@@ -1,6 +1,6 @@
 # Project Methodology
 
-The project followed a structured workflow, starting with data preparation and customer behaviour analysis in Snowflake SQL and ending with interactive business intelligence reporting in Power BI.
+The project followed a structured workflow, starting with data preparation and customer behavior analysis in Snowflake SQL and ending with interactive business intelligence reporting in Power BI.
 
 ---
 
@@ -13,10 +13,10 @@ The data preparation process included:
 - Loading the original dataset into Snowflake.
 - Profiling the dataset to understand its structure and data quality.
 - Identifying missing Customer IDs.
-- Identifying cancelled invoices and negative quantities.
+- Identifying canceled invoices and negative quantities.
 - Identifying zero and negative prices.
 - Identifying exact duplicate transaction records.
-- Applying data cleaning rules to exclude invalid records.
+- Applying data cleaning rules to exclude records with missing customer IDs, canceled invoices, and invalid prices.
 - Creating a cleaned transaction table.
 - Performing record count and data quality validation.
 
@@ -28,9 +28,9 @@ The cleaned dataset provided the foundation for subsequent SQL analysis and Powe
 
 ---
 
-## Phase 2 — Customer Behaviour Analysis
+## Phase 2 — customer behavior analysis
 
-After data preparation, SQL was used to analyze customer purchasing behaviour, spending patterns, and customer segmentation.
+After data preparation, SQL was used to analyze customer purchasing behavior, spending patterns, and customer segmentation.
 
 The analysis included:
 
@@ -88,7 +88,7 @@ Power Query was used to prepare the imported data for reporting, including revie
 
 The final Power BI project uses imported CSV files rather than a live Snowflake connection.
 
-### 4.2 Data Modelling
+### 4.2 Data Modeling
 
 A star-schema-based data model was developed using the Fact Sales table and its associated dimension tables.
 
@@ -126,7 +126,7 @@ A total of 34 DAX measures were developed and organized into six display folders
 | Time Intelligence | 2 |
 | **Total** | **34** |
 
-These measures support executive KPI calculations, customer behaviour analysis, RFM segment reporting, dynamic spending contribution analysis, product performance, and time-based comparisons.
+These measures support executive KPI calculations, customer behavior analysis, RFM segment reporting, dynamic spending contribution analysis, product performance, and time-based comparisons.
 
 ### 4.4 Dynamic Customer Spending Contribution
 
@@ -220,7 +220,7 @@ The final dashboard combines Snowflake SQL analysis and Power BI reporting to pr
 The dashboard helps users:
 
 - Monitor key business performance indicators.
-- Understand customer purchasing behaviour.
+- Understand customer purchasing behavior.
 - Identify repeat and one-time customers.
 - Evaluate customer segments and retention opportunities.
 - Analyze customer spending concentration.
@@ -234,4 +234,4 @@ Business insights and recommendations were developed based on the analytical fin
 
 All spending figures represent gross spending from retained transactions rather than net revenue after returns and cancellations.
 
-The project demonstrates an end-to-end data analytics workflow, from data preparation and customer analysis in Snowflake SQL to data modelling, DAX calculations, interactive visualization, and business intelligence reporting in Power BI.
+The project demonstrates an end-to-end data analytics workflow, from data preparation and customer analysis in Snowflake SQL to Data Modeling, DAX calculations, interactive visualization, and business intelligence reporting in Power BI.

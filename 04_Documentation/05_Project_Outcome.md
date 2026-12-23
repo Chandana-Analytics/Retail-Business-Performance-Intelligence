@@ -1,6 +1,6 @@
 # Project Outcome
 
-The **Retail Business Performance Intelligence** project successfully transformed SQL-based customer behaviour analysis into an interactive Power BI reporting solution that provides a structured view of historical retail business performance.
+The **Retail Business Performance Intelligence** project successfully transformed SQL-based customer behavior analysis into an interactive Power BI reporting solution that provides a structured view of historical retail business performance.
 
 The project extends the Retail Customer Behavior Analysis SQL project by integrating Snowflake reporting-layer CSV files and customer-level RFM segmentation results into Power BI.
 
@@ -9,7 +9,7 @@ The project extends the Retail Customer Behavior Analysis SQL project by integra
 The completed project delivers:
 
 - A cleaned dataset containing 805,549 transaction records.
-- Nine SQL analytical outputs covering customer behaviour, segmentation, and spending contribution.
+- Nine SQL analytical outputs covering customer behavior, segmentation, and spending contribution.
 - Five reporting views developed in Snowflake.
 - A structured Power BI data model containing nine tables and five relationships.
 - 34 DAX measures organized into six display folders.
@@ -46,9 +46,9 @@ The completed analysis produced the following key results:
 
 October and November each recorded more than £1 million in gross spending in both 2010 and 2011, indicating recurring year-end spending patterns within the available analysis period.
 
-### Repeat Purchase Behaviour
+### Repeat Purchase Behavior
 
-Approximately 72.39% of customers placed more than one order during the analysis period, highlighting the importance of repeat purchasing behaviour.
+Approximately 72.39% of customers placed more than one order during the analysis period, highlighting the importance of repeat purchasing behavior.
 
 ### High-Value Customer Contribution
 
@@ -77,7 +77,7 @@ Based on the analytical findings, the following recommendations were developed:
 The completed dashboard enables business users to:
 
 - Monitor overall business performance through executive KPIs.
-- Understand customer purchasing behaviour and repeat purchase patterns.
+- Understand customer purchasing behavior and repeat purchase patterns.
 - Identify high-value customer segments and potential retention opportunities.
 - Evaluate customer spending concentration and associated business risks.
 - Analyze product performance based on gross spending, orders, and quantity sold.
@@ -93,7 +93,7 @@ The project analyzes historical retail transactions from 1 December 2009 to 9 De
 
 Spending figures represent gross spending from retained transactions rather than net revenue after returns and cancellations.
 
-Repeat purchase classifications and RFM segments describe customer behaviour within the available analysis period. They do not establish current customer loyalty or confirmed customer churn.
+Repeat purchase classifications and RFM segments describe customer behavior within the available analysis period. They do not establish current customer loyalty or confirmed customer churn.
 
 Geographical analysis is based on assigned customer countries, and product counts represent distinct stock codes, including non-merchandise entries.
 
@@ -103,6 +103,6 @@ The business recommendations are based on observed historical patterns and repre
 
 ## 7. Final Project Outcome
 
-By combining **Snowflake SQL** for data preparation and customer behaviour analysis with **Power BI** for data modelling, DAX calculations, and interactive reporting, the project demonstrates a complete end-to-end data analytics workflow.
+By combining **Snowflake SQL** for data preparation and customer behavior analysis with **Power BI** for data modeling, DAX calculations, and interactive reporting, the project demonstrates a complete end-to-end data analytics workflow.
 
 The final solution transforms historical retail transaction data into meaningful business information, measurable analytical findings, and actionable recommendations that support informed business decision-making.

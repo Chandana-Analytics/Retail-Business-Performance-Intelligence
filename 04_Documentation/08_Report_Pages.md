@@ -39,7 +39,7 @@ Helps business users monitor overall performance, understand historical spending
 
 ### Objective
 
-Analyze customer purchasing behaviour, repeat purchase patterns, and customer-level performance.
+Analyze customer purchasing behavior, repeat purchase patterns, and customer-level performance.
 
 ### KPIs
 
@@ -66,7 +66,7 @@ Customer classifications are based on distinct invoice counts within the availab
 
 Customers with one distinct invoice are classified as one-time customers, while customers with more than one distinct invoice are classified as repeat customers.
 
-Repeat purchasing behaviour does not necessarily indicate confirmed customer loyalty.
+Repeat purchasing behavior does not necessarily indicate confirmed customer loyalty.
 
 ### Business Value
 
@@ -234,12 +234,12 @@ Summarize the major analytical findings and translate them into practical busine
 ### Key Analytical Areas
 
 - Year-end spending trends.
-- Repeat purchase behaviour.
+- Repeat purchase behavior.
 - High-value customer contribution.
 - Geographical spending concentration.
 - Customer spending concentration.
 
-### Filtering Behaviour
+### Filtering Behavior
 
 This page presents overall project findings based on the complete historical analysis period.
 
@@ -273,6 +273,6 @@ The report analyzes historical retail transactions and does not provide confirme
 
 ## 10. Conclusion
 
-The seven report pages provide an integrated view of retail business performance, customer purchasing behaviour, customer segmentation, spending concentration, product performance, and historical spending trends.
+The seven report pages provide an integrated view of retail business performance, customer purchasing behavior, customer segmentation, spending concentration, product performance, and historical spending trends.
 
 The report combines SQL-generated analytical results with dynamic Power BI calculations and interactive visualizations to support business intelligence reporting and informed decision-making.

@@ -133,7 +133,7 @@ Although the measure is named Total Sales, it represents gross spending from ret
 
 ## 7. Customer Intelligence Measures
 
-These measures support customer purchasing behaviour and customer-level analysis.
+These measures support customer purchasing behavior and customer-level analysis.
 
 | Measure | Calculation Logic |
 |---|---|
@@ -196,7 +196,7 @@ SELECTEDVALUE(
 
 The customer count measures classify customers based on the number of distinct invoices within the applicable filter context. The Customer Type measure returns the existing SQL-generated customer classification.
 
-Customer classifications describe purchasing behaviour within the available historical analysis period.
+Customer classifications describe purchasing behavior within the available historical analysis period.
 
 ## 8. Customer Segmentation Measures
 
@@ -465,7 +465,7 @@ Its recorded spending remains available in the monthly comparison table.
 
 Incomplete calendar quarters are excluded from the quarterly spending chart.
 
-## 12. Filter Context and Slicer Behaviour
+## 12. Filter Context and Slicer Behavior
 
 ### Country Filtering
 
@@ -543,12 +543,12 @@ Key DAX results were reconciled against the original SQL reference outputs and r
 | Top 20% Spending Contribution | 77.26% |
 | Top 10% Spending Contribution | 63.93% |
 
-The validation process also included reviewing relationship cardinalities, measure definitions, customer spending group results, decile results, slicer behaviour, and visual interactions.
+The validation process also included reviewing relationship cardinalities, measure definitions, customer spending group results, decile results, slicer behavior, and visual interactions.
 
 Minor rounding differences may occur between customer-level monetary values and transaction-level gross spending calculations.
 
 ## 15. Conclusion
 
-The Power BI data model combines relational data modelling, customer-level analytical tables, disconnected calculated tables, and DAX measures to support interactive business intelligence reporting.
+The Power BI data model combines relational data modeling, customer-level analytical tables, disconnected calculated tables, and DAX measures to support interactive business intelligence reporting.
 
-The model demonstrates the integration of SQL-based analytical methodologies with dynamic Power BI calculations, enabling business users to explore customer behaviour, spending concentration, product performance, and historical spending trends.
+The model demonstrates the integration of SQL-based analytical methodologies with dynamic Power BI calculations, enabling business users to explore customer behavior, spending concentration, product performance, and historical spending trends.

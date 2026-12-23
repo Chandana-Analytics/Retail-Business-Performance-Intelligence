@@ -1,6 +1,6 @@
 # Business Questions Answered
 
-The Retail Business Performance Intelligence dashboard was designed to answer key business questions related to overall business performance, customer purchasing behaviour, customer segmentation, spending concentration, product performance, geographical performance, and time-based spending trends.
+The Retail Business Performance Intelligence dashboard was designed to answer key business questions related to overall business performance, customer purchasing behavior, customer segmentation, spending concentration, product performance, geographical performance, and time-based spending trends.
 
 ---
 

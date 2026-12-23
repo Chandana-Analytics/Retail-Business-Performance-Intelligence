@@ -11,7 +11,7 @@ The design emphasizes readability, consistency, analytical clarity, and ease of 
 The report follows these design principles:
 
 - Maintain a consistent layout across analytical report pages.
-- Use a limited and consistent colour palette.
+- Use a limited and consistent color palette.
 - Position important KPIs prominently for immediate visibility.
 - Select visualizations according to their analytical purpose.
 - Maintain consistent typography, spacing, and alignment.
@@ -28,11 +28,11 @@ The visual theme emphasizes:
 - Consistent page headers.
 - Clear separation between KPI cards and analytical visuals.
 - Readable chart titles and data labels.
-- Appropriate colour contrast.
+- Appropriate color contrast.
 - Consistent formatting across related visualizations.
 - Clear presentation of positive and negative growth where applicable.
 
-Colours are used to support analytical interpretation rather than purely decorative purposes.
+Colors are used to support analytical interpretation rather than purely decorative purposes.
 
 ## 4. Typography and Layout
 
@@ -156,15 +156,15 @@ Conditional formatting is applied selectively to highlight important values, sup
 | Report Page | Column | Formatting |
 |---|---|---|
 | Customer Intelligence | Gross Spending | Light blue data bars |
-| Customer Intelligence | Customer Type | Conditional font colour |
-| Customer Segmentation | Segment | Conditional background colour |
+| Customer Intelligence | Customer Type | Conditional font color |
+| Customer Segmentation | Segment | Conditional background color |
 | Customer Segmentation | Lifetime Gross Spending | Light blue data bars |
-| Customer Segmentation | RFM Scores | Conditional background colours |
+| Customer Segmentation | RFM Scores | Conditional background colors |
 | Customer Spending Contribution | Gross Spending | Light blue data bars |
 | Customer Spending Contribution | Cumulative Spending % | Light green data bars |
-| Product Intelligence | Gross Spending | Green background colour scale |
-| Product Intelligence | Units Sold | Blue background colour scale |
-| Product Intelligence | Total Orders | Orange background colour scale |
+| Product Intelligence | Gross Spending | Green background color scale |
+| Product Intelligence | Units Sold | Blue background color scale |
+| Product Intelligence | Total Orders | Orange background color scale |
 | Time Intelligence | Gross Spending | Light blue data bars |
 
 ### 10.2 Data Bar Configuration
